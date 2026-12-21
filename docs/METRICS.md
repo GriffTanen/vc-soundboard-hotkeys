@@ -37,3 +37,4 @@ New rows are appended to the end of this file, so the table must stay last.
 | 2026-11-30 | 0 | 0 | n/a | n/a | n/a | n/a |
 | 2026-12-07 | 0 | 0 | n/a | n/a | n/a | n/a |
 | 2026-12-14 | 0 | 0 | n/a | n/a | n/a | n/a |
+| 2026-12-21 | 0 | 0 | n/a | n/a | n/a | n/a |
